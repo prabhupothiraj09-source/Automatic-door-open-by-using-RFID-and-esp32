@@ -21,3 +21,4 @@ This project demonstrates an automatic door access system using an ESP32 microco
 
 #Reference Video
 https://youtu.be/nrxMSOY69Lo?si=S6xSsx7rpdcTU0Nv
+https://youtu.be/AgCIbPhVoAw?si=IElGTPw3mOeO2Dpk
