@@ -1,7 +1,9 @@
 # Automatic-door-open-by-using-RFID-and-esp32
+
 An ESP32-based automatic door access system using RFID technology for secure authentication.This repository is created for learing purposes based on a documents the project concept and implementation
 
 #Project Overview
+
 This project demonstrates an automatic door access system using an ESP32 microcontroller and an RFID reader. When an authorized RFID card is scanned, the ESP32 verifies the card and opens the door using a servo motor. Unauthorized cards are denied access, improving security.
 
 #Features
